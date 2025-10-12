@@ -315,7 +315,9 @@
             </div>
     </section>
     </main>
+
     <!-- footer -->
+    
     <footer class="footer">
             <div class="container container-footer">
                 <div class="daddy-logo-p">
@@ -357,8 +359,84 @@
                     </li>
                 </ul>
             </div>
+            <div class="footer-form-subscribe">
+                <p class="footer-subscribe">Subscribe</p>
+                <form class="footer-form">
+                    <label class="footer-label">
+                        <input class="footer-input" name="email" type="email" placeholder="E-mail"/>
+                    </label>
+                    <button class="footer-button" type="submit">
+                        subscribe
+                        <svg class="footer-svg" width="24" height="24">
+                            <use href="./images/symbol-defs.svg#icon-Frame-3"></use>
+                        </svg>
+                    </button>
+                </form>
+            </div>
             </div>
     </footer>
-</body>
 
+    <!-- modal -->
+    
+        <div class="backdrop is-open">
+            <div class="modal">
+                <button class="modal-button" type="button" data-modal-close>
+                    <svg class="button-close" width="8" height="8">
+                        <use href="./images/symbol-defs.svg#icon-close"></use>
+                    </svg>
+                </button>
+                <p class="text-modalka">Leave your contacts and we will call you back</p>
+                <form>
+                    <div class="form-div">
+                        <label class="form-div-label" for="user-name">Name</label>
+                        <div class="label-div">
+                            <input class="form-input" id="user-name" name="user-name" type="text">
+                            <svg class="form-icon" width="18" height="24">
+                                <use href="./images/symbol-defs.svg#icon-person"></use>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="form-div">
+                        <label class="form-div-label" for="user-phone">Phone</label>
+                        <div class="label-div">
+                            <input class="form-input" id="user-phone" name="user-name" type="tel">
+                            <svg class="form-icon" width="18" height="24">
+                                <use href="./images/symbol-defs.svg#icon-phone"></use>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="form-div">
+                        <label class="form-div-label" for="user-email">Email</label>
+                        <div class="label-div">
+                            <input class="form-input" id="user-email" name="user-name" type="email">
+                            <svg class="form-icon" width="18" height="24">
+                                <use href="./images/symbol-defs.svg#icon-email"></use>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="form-div-comment">
+                        <label class="form-div-label" for="user-comment">Comment</label>
+                        <textarea class="text-area" name="user-comment" id="user-comment" placeholder="Text input"></textarea>
+                    </div>
+                    <div class="checkbox-div">
+                        <input class="visually-hidden" id="user-privacy" type="checkbox" value="true" name="user-privacy">
+                        <label class="label-checkbox" for="user-privacy">
+                            <span class="span-checkbox">
+                                <svg class="form-icon-vector" width="10" height="8">
+                                    <use href="./images/icons.svg#icon-vector"></use>
+                                </svg>
+                            </span>
+                            I accept the terms and conditions of the
+                            <a class="highlight" href="">Privacy Policy</a>
+                        </label>
+                    </div>
+                    <button class="button" type="button">Send</button>
+                    </form>
+                    </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+            <script src="./js/modal.js"></script> 
+</body>
 </html>

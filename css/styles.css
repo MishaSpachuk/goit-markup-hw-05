@@ -173,8 +173,14 @@ header {
 /* <*============SECTION1 =============================*> */ 
 
 .business {
+    max-width: 1440px;
     padding: 188px 0;
-    background-color: var(--color-navy-blue);
+    margin:0 auto;
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),url(../images/people1\ .jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
 }
 
 .business-text {
@@ -186,6 +192,29 @@ header {
     text-align: center;
     color: var(--color-white);
     margin: 0px auto 48px auto;
+}
+
+.button {
+    font-family: "Roboto", sans-serif;
+    border: none;
+    background-color: var(--color-iris);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: var(--color-white);
+    cursor: pointer;
+    display: block;
+    min-width: 169px;
+    height: 56px;
+    border-radius: 4px;
+    margin: 0px auto;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.button:hover,
+:focus {
+    background-color: var(--color-ocean);
 }
 
 /* =================SECTION2 =================================== */
@@ -388,10 +417,23 @@ header {
 
 /*=====================FOOTER=====================*/
 
+.div-icons {
+    margin-right: 80px;
+}
+
 .footer {
     background-color: var(--color-navy-blue);
     font-family: "Raleway", sans-serif;
     padding: 100px 0;
+}
+
+.container-footer {
+    display: flex;
+    align-items: first baseline;
+}
+
+.daddy-logo-p {
+    margin-right: 120px;
 }
 
 .footer-nav-studio {
@@ -419,15 +461,6 @@ header {
     color: var(--color-cloud);
     letter-spacing: 0.02em;
     max-width: 270px;
-}
-
-.container-footer {
-    display: flex;
-    align-items: first baseline;
-}
-
-.daddy-logo-p {
-    margin-right: 120px;
 }
 
 .social-media {
@@ -465,11 +498,283 @@ header {
     background-color: var(--color-iris);
 }
 
+.team-icons-href {
+    fill: var(--color-cloud);
+}
+
 .footer-href:hover,
 .footer-href:focus {
     background-color: var(--color-green);
 }
 
-.team-icons-href {
+/* ===============FOOTER-FORM======================= */
+
+.footer-form-subscribe {
+    margin-bottom: 16px;
+}
+
+.footer-subscribe {
+    margin-bottom: 16px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: var(--color-white);
+}
+
+.footer-form {
+    display: flex;
+    gap: 24px;
+}
+
+.footer-input {
+    width: 264px;
+    height: 40px;
+    border: 1px solid var(--color-white);
+    background-color: transparent;
+    font-size: 12px;
+    line-height: 2;
+    letter-spacing: 0.04em;
+    padding-left: 16px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    color: var(--color-white);
+}
+
+.footer-input::placeholder {
+    color: var(--color-white);
+}
+
+.footer-button {
+    min-width: 165px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: var(--color-white);
+    cursor: pointer;
+    background-color: var(--color-iris);
+    border: none;
+    border-radius: 4px;
+}
+
+.footer-button:hover,
+:focus {
+    background-color: var(--color-ocean);
+}
+
+.footer-svg {
+    margin-left: 16px;
+    fill: var(--color-white);
+}
+
+/* =================MODAL===================*/
+
+.backdrop {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(46, 47, 66, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1), visibility 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.backdrop.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.backdrop:not(.is-open) .modal {
+    transform: translate(-50%, -50%) scale(1.5);
+}
+
+.modal {
+    top: 50%;
+    left: 50%;
+    width: 408px;
+    min-height: 584px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 2px 1px 0 rgba(0, 0, 0, 0.2);
+    background-color: var(--color-dairy);
+    border-radius: 4px;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 72px 24px 24px 24px;
+}
+
+
+.modal-button {
+    height: 24px;
+    width: 24px;
+    position: absolute;
+    border-radius: 50%;
+    top: 24px;
+    right: 24px;
+    cursor: pointer;
+    background-color: var(--color-cornflower);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 0;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), border 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal-button:hover,
+.modal-button:focus {
+    background-color: var(--color-ocean);
+    border: none;
+    fill: var(--color-white);
+}
+
+.button-close {
+    transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-modalka {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: var(--color-navy-blue);
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+
+.form-div-label {
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: var(--color-light-slate);
+    display: block;
+    margin-bottom: 4px;
+    align-items: center;
+}
+
+.form-icon {
+    position: absolute;
+    left: 16px;
+    transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.form-div {
+    margin-bottom: 8px;
+}
+
+.label-div {
+    position: relative;
+}
+
+.form-input:focus {
+    border-color: var(--color-iris);
+}
+
+.form-input:focus+.form-icon {
+    fill: var(--color-iris);
+}
+
+.form-input {
+    width: 100%;
+    height: 40px;
+    border-radius: 4px;
+    background-color: transparent;
+    padding-left: 38px;
+    outline: transparent;
+    transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    border-color: var(--color-light-slate);
+    border: 1px solid rgba(46, 47, 66, 0.4);
+}
+
+.text-area {
+    width: 100%;
+    height: 120px;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: rgba(46, 47, 66, 0.4);
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 4px;
+    background-color: transparent;
+    padding: 8px 16px;
+    outline: transparent;
+    resize: none;
+    transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-area::placeholder {
+    color: var(--color-light-slate);
+}
+
+.text-area:focus {
+    border-color: var(--color-iris);
+}
+
+.checkbox-div {
+    margin-bottom: 24px;
+}
+
+.form-div-comment {
+    margin-bottom: 16px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
+.label-checkbox {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: var(--color-light-slate);
+}
+
+.span-checkbox {
+    width: 16px;
+    height: 16px;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 2px;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), border 250ms cubic-bezier(0.4, 0, 0.2, 1), fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    fill: transparent;
+    margin-left: 8px;
+}
+
+.visually-hidden:checked+.label-checkbox .span-checkbox {
+    background-color: var(--color-ocean);
+    border: none;
     fill: var(--color-cloud);
 }
+
+.highlight {
+    color: var(--color-iris);
+    text-decoration: underline;
+}
+
